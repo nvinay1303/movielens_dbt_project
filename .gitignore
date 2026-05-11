@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# dbt
+movielens_project/target/
+movielens_project/dbt_packages/
+movielens_project/logs/
+logs/
+
+# Credentials - never commit these
+snowflakenetflixuser_accessKeys.csv
+
+# Dataset files (large)
+ml-20m/
+
+# macOS
+.DS_Store
